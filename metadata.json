@@ -1,0 +1,6 @@
+{
+  "name": "PulseFit Tracker",
+  "description": "Comprehensive fitness tracker to monitor real-time workouts, daily activity levels, calorie intake, macro nutrients, and sleep stage patterns.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
